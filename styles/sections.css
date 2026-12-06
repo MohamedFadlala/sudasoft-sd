@@ -9,18 +9,18 @@
 }
 .site-nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.3rem); }
 .site-nav a, .site-footer a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
-.site-nav a:hover, .site-footer a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: .3em; }
+.site-nav a:hover, .site-footer a:hover { color: var(--blue-light); text-decoration: underline; text-underline-offset: .3em; }
 .menu-toggle { border: 1px solid var(--dark-line); background: transparent; border-radius: 6px; min-height: 44px; padding: .3rem .7rem; cursor: pointer; }
 
 .hero-grid { display: grid; grid-template-columns: .91fr 1.09fr; gap: clamp(2rem, 5.3vw, 5rem); align-items: center; padding-block: clamp(3.5rem, 7vw, 6.4rem); }
-.hero-context { display: flex; align-items: center; gap: .65rem; color: var(--accent); font-weight: 700; }
+.hero-context { display: flex; align-items: center; gap: .65rem; color: var(--blue-light); font-weight: 700; }
 .signal { width: 8px; height: 8px; background: currentColor; transform: rotate(45deg); flex: none; }
 .hero h1 { font-size: clamp(3.4rem, 6.15vw, 5.9rem); line-height: 1.08; margin-block: .9rem 1.35rem; }
 .hero-description { font-size: clamp(1.05rem, 1.65vw, 1.25rem); color: var(--on-dark-muted); max-inline-size: 30rem; }
 .hero .actions { margin-block-start: 1.65rem; }
 .hero-media { position: relative; min-inline-size: 0; padding: 0 0 11px 11px; }
-.hero-media::before { content: ""; position: absolute; inset: 16% 16% 0 0; background: var(--accent); }
-.hero-media img { position: relative; inline-size: 100%; aspect-ratio: 1.27; object-fit: cover; object-position: center; background: #35455c; }
+.hero-media::before { content: ""; position: absolute; inset: 16% 16% 0 0; background: var(--blue); }
+.hero-media img { position: relative; inline-size: 100%; aspect-ratio: 1.27; object-fit: cover; object-position: center; background: var(--blue-deep); }
 
 .products { background: var(--paper); }
 .section-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 1.25rem; margin-block-end: 1.65rem; }
@@ -34,10 +34,6 @@
 .product-wide { grid-column: span 3; }
 .product-top { display: flex; justify-content: space-between; align-items: center; margin-block-end: 1.15rem; }
 .product-icon { display: grid; place-items: center; width: 48px; height: 48px; background: var(--panel); color: var(--navy); }
-.icon-lab { background: #dcece5; }
-.icon-pharmacy { background: #f1e8f5; }
-.icon-business { background: #e1eaf7; }
-.icon-food { background: #faedcd; }
 .product-code { color: var(--muted); font: 700 .82rem/1.5 system-ui, sans-serif; letter-spacing: .05em; }
 .product h3 { font-size: 1.55rem; }
 .product p { color: var(--muted); margin-block: .55rem .65rem; }
@@ -50,7 +46,7 @@ summary:hover { color: var(--blue); }
 
 .about { color: var(--white); background: var(--navy); border-block-start: 1px solid var(--dark-line); }
 .about-grid, .faq-grid { display: grid; grid-template-columns: .92fr 1.08fr; gap: clamp(1.5rem, 6vw, 5.25rem); }
-.section-label { color: var(--accent); margin-block-end: .65rem; font-weight: 700; }
+.section-label { color: var(--blue-light); margin-block-end: .65rem; font-weight: 700; }
 .about-notes > div { border-block-start: 1px solid var(--dark-line); padding-block: .8rem; }
 .about-notes h3 { font-size: 1.23rem; margin-block-end: .22rem; }
 .about-notes p { color: var(--on-dark-muted); }
@@ -59,7 +55,7 @@ summary:hover { color: var(--blue); }
 .faq-list details:last-child { border-block-end: 1px solid var(--line); }
 .faq-list summary { font-size: 1.12rem; font-weight: 700; }
 .faq-list p { margin-block: 0 .75rem; color: var(--muted); }
-.contact { padding-block: 3.2rem; color: var(--navy); background: var(--accent); }
+.contact { padding-block: 3.2rem; color: var(--navy); background: var(--panel); }
 .contact-inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap; }
 .contact p { margin-block-start: .6rem; font-size: 1.05rem; }
 .site-footer { padding-block: 1.25rem; background: var(--navy); color: var(--on-dark-muted); font-size: .95rem; }

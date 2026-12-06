@@ -6,13 +6,15 @@
 }
 
 :root {
-  --navy: #101c30;
-  --ink: #17253a;
-  --muted: #45556a;
-  --blue: #194675;
-  --accent: #f7d56d;
-  --paper: #f8f6f0;
-  --panel: #e8edf3;
+  --navy: #0e1c2e;
+  --ink: var(--navy);
+  --muted: #485c74;
+  --blue: #456184;
+  --blue-deep: #344d6b;
+  --blue-light: #b7cbe3;
+  --blue-light-hover: #d4e1f0;
+  --paper: #f4f7fb;
+  --panel: #e7eef7;
   --line: #cfd6de;
   --dark-line: #425168;
   --on-dark-muted: #ced9ea;
@@ -31,18 +33,18 @@ a { color: inherit; }
 button { color: inherit; font: inherit; }
 img { display: block; max-inline-size: 100%; height: auto; }
 section[id] { scroll-margin-block-start: 25px; }
-:focus-visible { outline: 3px solid #2675c1; outline-offset: 4px; }
-:is(.site-header, .hero, .site-footer, .about) :focus-visible { outline-color: var(--accent); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+:is(.site-header, .hero, .site-footer, .about) :focus-visible { outline-color: var(--blue-light); }
 .wrap { width: min(var(--wrap), 100% - 5rem); margin-inline: auto; }
 .section { padding-block: 5rem; }
 .actions { display: flex; flex-wrap: wrap; gap: .8rem; }
-.button { display: inline-flex; justify-content: center; align-items: center; gap: .7rem; min-height: 48px; padding: .64rem 1.15rem; border: 1px solid transparent; border-radius: 5px; background: var(--accent); color: var(--navy); text-decoration: none; font-weight: 700; }
-.button:hover { background: #ffe6a0; }
+.button { display: inline-flex; justify-content: center; align-items: center; gap: .7rem; min-height: 48px; padding: .64rem 1.15rem; border: 1px solid transparent; border-radius: 5px; background: var(--blue-light); color: var(--navy); text-decoration: none; font-weight: 700; }
+.button:hover { background: var(--blue-light-hover); }
 .button-small { min-height: 44px; padding: .42rem .9rem; font-size: .94rem; }
 .button-outline { color: var(--white); border-color: #8b9bb1; background: transparent; }
 .button-outline:hover { background: #21344e; }
-.button-light { color: var(--white); background: var(--navy); }
-.button-light:hover { background: #263c56; }
+.button-brand { color: var(--white); background: var(--blue); }
+.button-brand:hover { background: var(--blue-deep); }
 .sr-only, .skip-link:not(:focus) { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .skip-link:focus { position: absolute; z-index: 5; top: .5rem; inset-inline-start: .5rem; background: white; padding: .5rem 1rem; }
 

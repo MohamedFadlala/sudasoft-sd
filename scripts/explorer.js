@@ -11,8 +11,11 @@ export function initExplorer() {
     preview.querySelector("h2").textContent = product.querySelector("h3").textContent;
     preview.querySelector("ul").replaceWith(product.querySelector("ul").cloneNode(true));
     const link = product.querySelector(".product-link").cloneNode(true);
-    link.removeAttribute("class");
-    preview.querySelector("a").replaceWith(link);
+    link.className = "preview-download";
+    preview.querySelector(".preview-download").replaceWith(link);
+    const pageLink = preview.querySelector(".preview-page");
+    pageLink.href = product.querySelector("h3 a").href;
+    pageLink.textContent = "استكشف نظام " + preview.querySelector(".system-code").textContent + " ←";
   }
 
   products.forEach((product, index) => {

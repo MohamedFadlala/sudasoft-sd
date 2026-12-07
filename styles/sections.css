@@ -156,3 +156,8 @@ summary:hover { color: var(--blue); }
   .landing-grid,.workflow { grid-template-columns:1fr; }
   .product-art { flex-direction:row; align-items:center; }
 }
+
+.hms-demo { display:block; width:100%; height:auto; background:var(--navy); border-radius:1rem; }
+@media (min-width:701px) {
+  .hms-intro { grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); }
+}

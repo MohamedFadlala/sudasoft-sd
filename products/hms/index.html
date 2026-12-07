@@ -8,6 +8,7 @@
   <meta property="og:description" content="يربط استقبال المرضى والعيادات والأقسام الداخلية والمعمل والصيدلية ضمن سير عمل واحد.">
   <link rel="icon" href="../../assets/icon.png">
   <link rel="stylesheet" href="../../styles/base.css"><link rel="stylesheet" href="../../styles/sections.css">
+  <script type="module" src="../../scripts/hms-player.js"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
@@ -19,10 +20,10 @@
     <section class="landing-intro"><div class="wrap landing-grid hms-intro">
       <div><p class="hero-context">سوداسوفت للأعمال في السودان</p><h1>نظام إدارة المستشفيات</h1><p class="landing-description">يربط استقبال المرضى والعيادات والأقسام الداخلية والمعمل والصيدلية ضمن سير عمل واحد.</p>
       <div class="actions"><a class="button button-brand" href="https://sudasoft-sd.netlify.app/downloads/sudasoft-hms.exe">تنزيل <bdi>HMS</bdi> لويندوز ↓</a><a class="button" href="#contact">استفسر عن الترخيص</a></div></div>
-      <video class="hms-demo" width="1920" height="1080" autoplay muted playsinline controls aria-label="عرض توضيحي لنظام إدارة المستشفيات">
+      <div class="hms-player"><video class="hms-demo" width="1920" height="1080" autoplay playsinline controls aria-label="عرض توضيحي لنظام إدارة المستشفيات">
         <source src="demo.mp4" type="video/mp4">
         <a href="demo.mp4">شاهد فيديو نظام إدارة المستشفيات</a>
-      </video>
+      </video><button class="button button-brand hms-start" type="button" hidden>تشغيل الفيديو بالصوت</button></div>
     </div></section>
     <section class="section"><div class="wrap"><h2>من الاستقبال إلى التحصيل</h2><div class="workflow"><article><h3>ملفات المرضى</h3><p>سجّل الزيارة واربطها بملف المريض عند وصوله إلى المستشفى.</p></article>
 <article><h3>متابعة الأقسام</h3><p>تابع الزيارة بين العيادة والمعمل والصيدلية عبر شبكة المستشفى.</p></article>

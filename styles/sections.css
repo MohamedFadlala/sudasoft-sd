@@ -161,3 +161,5 @@ summary:hover { color: var(--blue); }
 @media (min-width:701px) {
   .hms-intro { grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); }
 }
+.hms-player { position:relative; }
+.hms-start { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); white-space:nowrap; cursor:pointer; }

@@ -157,9 +157,9 @@ summary:hover { color: var(--blue); }
   .product-art { flex-direction:row; align-items:center; }
 }
 
-.hms-demo { display:block; width:100%; height:auto; background:var(--navy); border-radius:1rem; }
+.demo-video { display:block; width:100%; height:auto; background:var(--navy); border-radius:1rem; }
 @media (min-width:701px) {
-  .hms-intro { grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); }
+  .demo-intro { grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr); }
 }
-.hms-player { position:relative; }
-.hms-start { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); white-space:nowrap; cursor:pointer; }
+.demo-player { position:relative; }
+.demo-start { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); white-space:nowrap; cursor:pointer; }

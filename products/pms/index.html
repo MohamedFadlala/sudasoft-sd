@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <title>نظام إدارة الصيدليات (PMS) | سوداسوفت</title>
-  <meta name="description" content="يجمع البيع وصرف الوصفات وإدارة المخزون ومتابعة تواريخ الصلاحية في نظام للصيدلية.">
+  <meta name="description" content="أدِر مبيعات الصيدلية ووصفاتها ومشترياتها في برنامج ويندوز يعمل دون إنترنت. تابع كل دفعة بسعرها وصلاحيتها، واعرف أي الوصفات جاهزة للتسليم.">
   <meta property="og:title" content="سوداسوفت PMS | إدارة الصيدليات">
-  <meta property="og:description" content="يجمع البيع وصرف الوصفات وإدارة المخزون ومتابعة تواريخ الصلاحية في نظام للصيدلية.">
+  <meta property="og:description" content="أدِر مبيعات الصيدلية ووصفاتها ومشترياتها في برنامج ويندوز يعمل دون إنترنت. تابع كل دفعة بسعرها وصلاحيتها، واعرف أي الوصفات جاهزة للتسليم.">
   <link rel="icon" href="../../assets/icon.png">
   <link rel="stylesheet" href="../../styles/base.css"><link rel="stylesheet" href="../../styles/sections.css">
+  <script type="module" src="../../scripts/demo-player.js"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
@@ -16,14 +17,26 @@
     <a href="../../#products">جميع الأنظمة</a>
   </div></header>
   <main id="main">
-    <section class="landing-intro"><div class="wrap landing-grid">
-      <div><p class="hero-context">سوداسوفت للأعمال في السودان</p><h1>نظام إدارة الصيدليات</h1><p class="landing-description">يجمع البيع وصرف الوصفات وإدارة المخزون ومتابعة تواريخ الصلاحية في نظام للصيدلية.</p>
+    <section class="landing-intro"><div class="wrap landing-grid demo-intro">
+      <div><p class="hero-context">سوداسوفت للأعمال في السودان</p><h1>نظام إدارة الصيدليات</h1><p class="landing-description">أدِر مبيعات الصيدلية ووصفاتها ومشترياتها في برنامج ويندوز يعمل دون إنترنت. تابع كل دفعة بسعرها وصلاحيتها، واعرف أي الوصفات جاهزة للتسليم.</p>
       <div class="actions"><a class="button button-brand" href="https://sudasoft-sd.netlify.app/downloads/sudasoft-pms.exe">تنزيل <bdi>PMS</bdi> لويندوز ↓</a><a class="button" href="#contact">استفسر عن الترخيص</a></div></div>
-      <div class="product-art" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 15l-2-2m7-6a4 4 0 0 1 6 6l-7 7a4 4 0 0 1-6-6z"/></svg><b dir="ltr">PMS</b></div>
+      <div class="demo-player"><video class="demo-video" width="1920" height="1080" autoplay playsinline controls aria-label="عرض توضيحي لنظام إدارة الصيدليات">
+        <source src="demo.mp4" type="video/mp4">
+        <a href="demo.mp4">شاهد فيديو نظام إدارة الصيدليات</a>
+      </video><button class="button button-brand demo-start" type="button" hidden>تشغيل الفيديو بالصوت</button></div>
     </div></section>
-    <section class="section"><div class="wrap"><h2>من رفّ الدواء إلى نقطة البيع</h2><div class="workflow"><article><h3>الأصناف والدُفعات</h3><p>تابع رصيد الدواء حسب الدفعة وتاريخ انتهاء الصلاحية.</p></article>
-<article><h3>الصرف والمبيعات</h3><p>سجّل صرف الوصفات ومبيعات الصيدلية والمرتجعات.</p></article>
-<article><h3>حركة المخزون</h3><p>راجع حركة كل صنف لتعرف ما بيع وما تبقّى على الرف.</p></article></div></div></section>
+    <section class="section">
+      <div class="wrap"><h2>من استلام الدواء إلى تسليم الوصفة</h2>
+        <div class="workflow">
+          <article><h3>بيع بالباركود أو بالاسم العلمي</h3><p>امسح باركود العبوة أو ابحث بالمادة الفعّالة. يمكنك تعليق عملية بيع لخدمة الزبون التالي ثم العودة إليها في نفس الجلسة.</p></article>
+          <article><h3>من الوصفة إلى الاستلام</h3><p>سجّل الأدوية المطلوبة وحدّد الكميات المتاحة. يتابع الكاشير قيمة الوصفة المجهّزة عند تفعيل التحصيل المنفصل، ثم يؤكد الصيدلي التسليم.</p></article>
+          <article><h3>الصلاحية والنواقص</h3><p>يعطي النظام الأولوية للدُفعات الأقرب انتهاءً ويمنع بيع الأدوية المنتهية. راجع الدُفعات التي ستنتهي خلال ٩٠ يوماً وسجّل طلبات الأدوية غير المتوفرة.</p></article>
+          <article><h3>شراء بالعبوة وبيع بالوحدة</h3><p>أدخل العبوات المدفوعة والمجانية في فاتورة المورد. يحوّلها النظام إلى وحدات ويوزّع التكلفة عليها مع حفظ قيمة الفاتورة.</p></article>
+          <article><h3>جرد يمكن تتبّعه</h3><p>استورد الرصيد الافتتاحي من ملف CSV وراجعه قبل اعتماده. يعرض سجل الحركة الكمية قبل كل تعديل وبعده واسم الموظف الذي سجّله.</p></article>
+          <article><h3>إقفال يوم الصيدلية</h3><p>راجع صافي المبيعات بعد المرتجعات والمشتريات وقيمة المخزون بالتكلفة. اطبع ملخص اليوم على ورق عادي أو بطابعة حرارية.</p></article>
+        </div>
+      </div>
+    </section>
     <section class="contact" id="contact"><div class="wrap contact-inner"><div><h2>تواصل مع سوداسوفت</h2><p>للاستفسار عن تثبيت نظام إدارة الصيدليات أو ترخيصه، اتصل بفريقنا.</p></div>
       <a class="button button-brand" href="tel:+249961672932">اتصل بنا <bdi>0961672932</bdi></a></div></section>
   </main>

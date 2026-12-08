@@ -1,5 +1,5 @@
-const video = document.querySelector(".hms-demo");
-const start = document.querySelector(".hms-start");
+const video = document.querySelector(".demo-video");
+const start = document.querySelector(".demo-start");
 
 function attemptPlayback() {
   video.play().catch((error) => {

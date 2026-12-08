@@ -8,6 +8,7 @@
   <meta property="og:description" content="أدِر طلبات الطاولات والسفري والتوصيل من شاشة بيع واحدة، ووجّه كل طلب إلى محطة التحضير المناسبة. يستمر فريقك في استقبال الطلبات عبر الشبكة المحلية عند انقطاع الإنترنت.">
   <link rel="icon" href="../../assets/icon.png">
   <link rel="stylesheet" href="../../styles/base.css"><link rel="stylesheet" href="../../styles/sections.css">
+  <script type="module" src="../../scripts/demo-player.js"></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
@@ -16,10 +17,16 @@
     <a href="../../#products">جميع الأنظمة</a>
   </div></header>
   <main id="main">
-    <section class="landing-intro"><div class="wrap landing-grid">
+    <section class="landing-intro"><div class="wrap landing-grid demo-intro">
       <div><p class="hero-context">سوداسوفت للأعمال في السودان</p><h1>نظام إدارة المطاعم</h1><p class="landing-description">أدِر طلبات الطاولات والسفري والتوصيل من شاشة بيع واحدة، ووجّه كل طلب إلى محطة التحضير المناسبة. يستمر فريقك في استقبال الطلبات عبر الشبكة المحلية عند انقطاع الإنترنت.</p>
       <div class="actions"><a class="button button-brand" href="https://sudasoft-sd.netlify.app/downloads/sudasoft-rms.exe">تنزيل <bdi>RMS</bdi> لويندوز ↓</a><a class="button" href="#contact">استفسر عن الترخيص</a></div></div>
-      <div class="product-art" aria-hidden="true"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18h16M6 15a6 6 0 0 1 12 0M4 15h16M12 7v2"/></svg><b dir="ltr">RMS</b></div>
+      <div class="demo-player">
+        <video class="demo-video" width="1920" height="1080" autoplay playsinline controls aria-label="عرض توضيحي لنظام إدارة المطاعم">
+          <source src="demo.mp4" type="video/mp4">
+          <a href="demo.mp4">شاهد فيديو نظام إدارة المطاعم</a>
+        </video>
+        <button class="button button-brand demo-start" type="button" hidden>تشغيل الفيديو بالصوت</button>
+      </div>
     </div></section>
     <section class="section">
       <div class="wrap"><h2>من الطاولة إلى المطبخ</h2>

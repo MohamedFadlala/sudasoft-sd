@@ -9,6 +9,6 @@ Arabic, right-to-left company and product site for SudaSoft. The site uses stati
 
 Run `python -m http.server 8000` in this directory and open `http://localhost:8000` to preview.
 
-The public site is at <https://sudasoft-sd.netlify.app/>. GitHub Pages also serves the root of `main`.
+Netlify automatically publishes the repository root to <https://sudasoft-sd.netlify.app/> on pushes to main. GitHub Pages also serves the root of `main`.
 
 Netlify serves the branded `/downloads/` routes in `_redirects`. Both copies of the site link to those routes. Update the corresponding redirect when publishing a new Windows installer.

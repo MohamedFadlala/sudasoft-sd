@@ -9,6 +9,6 @@ Arabic, right-to-left company and product site for SudaSoft. The site uses stati
 
 Run `python -m http.server 8000` in this directory and open `http://localhost:8000` to preview.
 
-Netlify automatically publishes the repository root to <https://sudasoft-sd.netlify.app/> on pushes to main. GitHub Pages also serves the root of `main`.
+GitHub Pages publishes the repository root from `main` at <https://sudasoft.sd/>.
 
-Netlify serves the branded `/downloads/` routes in `_redirects`. Both copies of the site link to those routes. Update the corresponding redirect when publishing a new Windows installer.
+Product pages link to the static pages under `downloads/`. When publishing a new Windows installer, update the release asset URL in both the refresh and fallback link on the matching download page, and update the version and size on its product page.

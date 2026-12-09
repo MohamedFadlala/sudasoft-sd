@@ -112,7 +112,7 @@ summary:hover { color: var(--blue); }
 .hero-copy { padding-block:clamp(1.25rem, 4vw, 3.6rem); }
 .hero-description { max-inline-size:60ch; }
 .site-nav a:last-child, .product-nav a:last-child { font-weight:700; color:var(--navy); }
-.product-link { background:var(--navy); color:white; }
+.product-link { padding:.45rem .9rem; border-radius:.65rem; background:var(--navy); color:white; text-decoration:none; }
 .product-link:hover { background:var(--blue); color:white; }
 .product-nav { display:flex; align-items:center; gap:1rem; flex-wrap:wrap; }
 .product-nav a { display:inline-flex; align-items:center; min-height:44px; text-underline-offset:.25em; }

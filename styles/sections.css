@@ -134,3 +134,4 @@ summary:hover { color: var(--blue); }
   .product p { display:none; }
   .product-link { align-self:stretch; justify-content:center; font-size:.85rem; padding-inline:.35rem; }
 }
+.demo-summary p + p { margin-block-start:.65rem; }
